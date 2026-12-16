@@ -16,7 +16,7 @@
 
 {% block dialog_body %}
     <form method="post" id="exchange-rate-source-form" action="{{ path('app_exchange_rate_settings_source') }}" class="grid gap-4" novalidate data-exchange-rate-source-form>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\ExchangeRate\\Infrastructure\\Controller\\ExchangeRateSettingsController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\ExchangeRate\\Integration\\Ui\\Controller\\ExchangeRateSettingsController::TOKEN')) }}">
         {% if options|length > 1 %}
             <twig:Ui:RadioCards name="source" id="source" :legend="'exchange_rate.settings.form.source'|trans" :options="options" :value="value" :error="error ? error|trans : null" />
         {% else %}

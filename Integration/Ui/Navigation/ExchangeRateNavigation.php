@@ -6,9 +6,9 @@
 
 declare(strict_types=1);
 
-namespace Foresi\ExchangeRate\Infrastructure\Navigation;
+namespace Foresi\ExchangeRate\Integration\Ui\Navigation;
 
-use Foresi\ExchangeRate\Infrastructure\Controller\ExchangeRateSettingsController;
+use Foresi\ExchangeRate\Integration\Ui\Controller\ExchangeRateSettingsController;
 use Foresi\Identity\Contract\StaffCheck;
 use Foresi\Ui\Contract\Navigation\CoreNavigationAreas;
 use Foresi\Ui\Contract\Navigation\NavigationArea;

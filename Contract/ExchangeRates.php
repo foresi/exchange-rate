@@ -6,10 +6,9 @@
 
 declare(strict_types=1);
 
-namespace Foresi\ExchangeRate\Application;
+namespace Foresi\ExchangeRate\Contract;
 
-use Foresi\ExchangeRate\Domain\ExchangeRate;
-use Foresi\ExchangeRate\Domain\RateNotAvailable;
+use Foresi\ExchangeRate\Application\RateSources;
 
 /**
  * The rate of a currency to CZK on a date, from the source the firm converts
@@ -21,6 +20,8 @@ use Foresi\ExchangeRate\Domain\RateNotAvailable;
  * it, and a date before the day's publication has the previous one. A date
  * not stored yet is fetched and stored; a date in the future has today's
  * rate. CZK is 1 CZK for 1 CZK.
+ *
+ * Since module API 4.0.
  */
 interface ExchangeRates
 {

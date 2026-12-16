@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\ExchangeRate\Infrastructure\Controller;
+namespace Foresi\ExchangeRate\Integration\Ui\Controller;
 
 use Foresi\ExchangeRate\Application\ExchangeRateRefused;
 use Foresi\ExchangeRate\Application\RateSourceReads;
